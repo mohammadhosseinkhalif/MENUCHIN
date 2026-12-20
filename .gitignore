@@ -1,0 +1,50 @@
+# ===== تنظیمات محلی و اطلاعات محرمانه =====
+# تنظیمات اتصال دیتابیس؛ نصب‌کننده (Setup) این فایل را خودکار می‌سازد.
+Core/config.local.php
+Core/config.local.*.php
+*.local.php
+!Core/config.local.example.php
+
+# متغیرهای محیطی
+.env
+.env.*
+
+# قفل نصب؛ پس از نصب توسط Setup ساخته می‌شود.
+Setup/install.lock
+
+# ===== فایل‌های آپلودی کاربران =====
+# محتوای پوشه آپلود داده کاربران است و نباید در ریپازیتوری باشد؛
+# فقط فایل .htaccess برای محافظت از پوشه نگه داشته می‌شود.
+UI/uploads/*
+!UI/uploads/.htaccess
+
+# ===== خروجی دیتابیس و فایل‌های پشتیبان =====
+*.sql
+!Database/schema.sql
+*.sql.gz
+*.dump
+*.bak
+*.backup
+
+# ===== لاگ و فایل‌های موقت =====
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+.cache/
+
+# ===== ابزارها و تنظیمات محلی توسعه‌دهنده =====
+.freebuff/
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+node_modules/
+/vendor/
+
+# ===== فایل‌های سیستمی =====
+.DS_Store
+Thumbs.db
+desktop.ini
+Desktop.ini

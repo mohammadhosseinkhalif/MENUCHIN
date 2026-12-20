@@ -1,0 +1,235 @@
+/* ============================================================
+   منوچین | لایه بازطراحی بصری نهایی (فرانت‌اند و پنل)
+   زبان بصری یکپارچه: بنفش عمیق، زرد گرم، کرم روشن و کارت‌های نرم
+   ============================================================ */
+
+/* ---------- آیکون‌ها ---------- */
+.bi { line-height: 1; vertical-align: -0.125em; display: inline-block; }
+.srv-icon .bi, .step-icon .bi, .adv-icon .bi, .float-icon .bi, .faq-contact-icon .bi,
+.empty-emoji .bi, .order-success-emoji .bi, .about-value-icon .bi, .contact-icon .bi,
+.contact-panel-icon .bi, .detail-info-icon .bi, .order-side-icon .bi, .about-mini-list .bi,
+.about-badge .bi, .order-admin-meta .bi, .rest-city .bi, .listing-city .bi, .panel-empty-emoji .bi,
+.stat-icon .bi, .quick-action-icon .bi, .menu-stat-icon .bi, .panel-nav-icon .bi,
+.table-action .bi, .icon-btn .bi { font-size: 1em; vertical-align: 0; }
+.srv-badge .bi, .theme-pill .bi, .profile-info-icon .bi, .search-big-icon .bi { vertical-align: -0.1em; }
+.table-action .bi, .icon-btn .bi { font-size: 14px; }
+.table-feature-btn .bi { font-size: 16px; }
+
+/* ---------- پایه فرانت‌اند ---------- */
+body.site {
+    background:
+        radial-gradient(900px 500px at 100% -10%, rgba(255, 210, 30, .12), transparent 60%),
+        radial-gradient(800px 520px at 0% 0%, rgba(91, 43, 224, .07), transparent 55%),
+        #fbf9f4;
+    color: #17131f;
+}
+body.site .container { width: min(1200px, 100% - 40px); }
+body.site h1, body.site h2, body.site h3 { letter-spacing: -.2px; }
+body.site p { color: #57506a; }
+
+/* ---------- هدر شیشه‌ای و ناوبری ---------- */
+body.site .site-header {
+    background: rgba(251, 249, 244, .82);
+    border-bottom: 1px solid rgba(23, 19, 31, .06);
+    box-shadow: 0 8px 30px rgba(23, 19, 31, .04);
+}
+body.site .site-header.is-scrolled { background: rgba(255, 255, 255, .92); box-shadow: 0 14px 38px rgba(23, 19, 31, .09); }
+body.site .header-inner { height: 80px; gap: 22px; }
+body.site .brand-mark { width: 50px; height: 50px; border-radius: 16px; box-shadow: 0 10px 24px rgba(23, 19, 31, .1); }
+body.site .brand-text strong { font-size: 29px; }
+body.site .main-nav { gap: 2px; background: rgba(255, 255, 255, .55); border: 1px solid rgba(23, 19, 31, .06); padding: 4px; border-radius: 16px; }
+body.site .nav-link { padding: 9px 13px; border-radius: 12px; font-size: 13px; color: #494358; }
+body.site .nav-link:hover { color: #4a22c4; background: #f0eaff; }
+body.site .nav-link.is-active { color: #4a22c4; background: #fff; box-shadow: 0 4px 12px rgba(91, 43, 224, .1); }
+body.site .nav-link.is-active::after { display: none; }
+body.site .header-login { padding: 9px 13px; border-radius: 12px; border: 1px solid transparent; }
+body.site .header-login:hover { background: #fff; border-color: var(--line); }
+
+/* ---------- دکمه‌ها ---------- */
+body.site .btn, body.auth-body .btn {
+    border-radius: 14px;
+    font-weight: 800;
+    letter-spacing: -.1px;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease, border-color .2s ease;
+}
+body.site .btn-primary, body.auth-body .btn-primary {
+    background: linear-gradient(135deg, #5b2be0 0%, #4a20c0 100%);
+    box-shadow: 0 12px 26px rgba(91, 43, 224, .28);
+}
+body.site .btn-primary:hover, body.auth-body .btn-primary:hover { background: linear-gradient(135deg, #4b20c8 0%, #39189e 100%); box-shadow: 0 16px 32px rgba(91, 43, 224, .34); }
+body.site .btn-yellow:hover { box-shadow: 0 14px 28px rgba(255, 210, 30, .38); }
+body.site .btn-outline { border-width: 1.5px; border-color: rgba(23, 19, 31, .22); }
+body.site .btn-outline:hover { background: #17131f; border-color: #17131f; }
+
+/* ---------- هیرو صفحه اصلی ---------- */
+body.page-home .hero { padding-top: 40px; }
+body.page-home .hero-copy h1 { letter-spacing: -.5px; }
+body.page-home .eyebrow {
+    background: rgba(255, 255, 255, .7);
+    border: 1px solid rgba(91, 43, 224, .16);
+    color: #3f1ca8;
+    border-radius: 99px;
+    padding: 7px 14px;
+    backdrop-filter: blur(8px);
+}
+body.page-home .hero-highlight {
+    background: linear-gradient(120deg, #ffd21e 0%, #ffb703 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+body.page-home .hero-stage { filter: drop-shadow(0 30px 60px rgba(23, 19, 31, .14)); }
+body.page-home .phone { box-shadow: 0 22px 50px rgba(23, 19, 31, .22); }
+body.page-home .float-card {
+    background: rgba(255, 255, 255, .94);
+    border: 1px solid rgba(23, 19, 31, .07);
+    box-shadow: 0 18px 40px rgba(23, 19, 31, .13);
+    border-radius: 18px;
+    backdrop-filter: blur(10px);
+}
+
+/* ---------- بخش‌ها و کارت‌ها ---------- */
+body.site .section { padding-top: 74px; padding-bottom: 74px; }
+body.site .section-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #f0eaff;
+    color: #4a22c4;
+    border-radius: 99px;
+    padding: 6px 13px;
+    font-weight: 800;
+    font-size: 11.5px;
+}
+body.site .section-kicker i { width: 6px; height: 6px; border-radius: 50%; background: var(--yellow); box-shadow: 0 0 0 3px rgba(255, 210, 30, .25); }
+body.site .section-kicker-yellow { background: rgba(255, 210, 30, .16); color: var(--yellow); }
+body.site .section-title { letter-spacing: -.4px; line-height: 1.3; }
+body.site .section-lead { color: #5f5872; line-height: 2.1; }
+
+body.site .srv-card, body.site .tpl-card, body.site .gallery-card, body.site .listing-card,
+body.site .rest-card, body.site .form-card, body.site .order-side-card, body.site .soft-cta,
+body.site .cta-panel, body.site .about-value, body.site .contact-card, body.site .detail-info-card,
+body.site .faq-item, body.site .order-success-card, body.site .tpl-detail-hero {
+    border-radius: 26px;
+}
+body.site .srv-card { box-shadow: 0 12px 34px rgba(23, 19, 31, .05); border: 1px solid rgba(23, 19, 31, .06); }
+body.site .srv-card:hover { box-shadow: 0 24px 48px rgba(23, 19, 31, .11); }
+body.site .srv-main { background: linear-gradient(145deg, #5b2be0 0%, #3f1bb0 55%, #27106f 100%); box-shadow: 0 26px 60px rgba(63, 27, 176, .3); }
+body.site .srv-yellow { background: linear-gradient(145deg, #ffe066 0%, #ffd21e 100%); }
+body.site .srv-icon { width: 50px; height: 50px; border-radius: 16px; font-size: 22px; }
+body.site .srv-main .srv-icon { box-shadow: 0 10px 24px rgba(0, 0, 0, .14); }
+
+body.site .step-card { border-radius: 24px; box-shadow: 0 12px 30px rgba(23, 19, 31, .06); border: 1px solid rgba(23, 19, 31, .05); }
+body.site .step-violet { background: linear-gradient(150deg, #5b2be0, #4320b5); }
+body.site .step-red { background: linear-gradient(150deg, #ff5b69, #e62e40); }
+body.site .step-yellow { background: linear-gradient(150deg, #ffe066, #ffd21e); }
+body.site .step-ink { background: linear-gradient(150deg, #221d34, #12101b); }
+body.site .adv-card { background: #fff; border: 1px solid rgba(23, 19, 31, .06); border-radius: 20px; box-shadow: 0 8px 24px rgba(23, 19, 31, .04); padding: 16px; }
+body.site .adv-image img, body.site .about-img img, body.site .cta-phone img { border-radius: 24px; }
+body.site .adv-image { border-radius: 28px; box-shadow: 0 24px 55px rgba(23, 19, 31, .16); }
+
+/* ---------- کارت قالب و رستوران ---------- */
+body.site .tpl-card, body.site .gallery-card, body.site .listing-card, body.site .rest-card {
+    background: #fff;
+    border: 1px solid rgba(23, 19, 31, .07);
+    box-shadow: 0 14px 36px rgba(23, 19, 31, .07);
+    transition: transform .25s ease, box-shadow .25s ease;
+    overflow: hidden;
+}
+body.site .tpl-card:hover, body.site .gallery-card:hover, body.site .listing-card:hover, body.site .rest-card:hover { transform: translateY(-6px); box-shadow: 0 26px 55px rgba(23, 19, 31, .13); }
+body.site .tpl-card-body, body.site .gallery-body, body.site .listing-body, body.site .rest-body { padding: 18px; }
+body.site .gallery-preview { border-radius: 0; }
+body.site .gallery-frame, body.site .tpl-phone { box-shadow: 0 16px 34px rgba(0, 0, 0, .2); }
+
+/* ---------- فرم‌ها، سفارش و ورود ---------- */
+body.site .form-card { background: #fff; border: 1px solid rgba(23, 19, 31, .07); box-shadow: 0 16px 40px rgba(23, 19, 31, .06); padding: 24px; }
+body.site .form-step { background: linear-gradient(135deg, #5b2be0, #4320b5); box-shadow: 0 8px 18px rgba(91, 43, 224, .26); }
+body.site .field input[type=text], body.site .field input[type=tel], body.site .field input[type=email],
+body.site .field input[type=password], body.site .field select, body.site .field textarea,
+body.auth-body .field input[type=text], body.auth-body .field input[type=password] {
+    background: #fbf9f5;
+    border: 1.5px solid #e8e1d8;
+    border-radius: 14px;
+    padding: 12px 14px;
+    font-size: 13.5px;
+    transition: border-color .2s, box-shadow .2s, background .2s;
+}
+body.site .field input:focus, body.site .field select:focus, body.site .field textarea:focus,
+body.auth-body .field input:focus {
+    outline: none;
+    background: #fff;
+    border-color: #6b3df0;
+    box-shadow: 0 0 0 4px rgba(91, 43, 224, .12);
+}
+body.site .form-card-head { margin-bottom: 16px; padding-bottom: 14px; border-bottom: 1px dashed #ebe4da; }
+body.site .order-submit { min-height: 54px; font-size: 15px; }
+body.site .order-side-card { border-radius: 24px; box-shadow: 0 14px 34px rgba(23, 19, 31, .07); }
+body.site .order-side-dark { background: linear-gradient(155deg, #1d172e, #12101b); }
+body.site .order-side-yellow { background: linear-gradient(150deg, #ffe066, #ffd21e); }
+body.site .order-consent { background: #fbf9f5; border: 1px solid #ece5db; border-radius: 14px; padding: 12px 14px; }
+body.site .order-success-card { background: #fff; border: 1px solid rgba(23, 19, 31, .07); box-shadow: 0 24px 60px rgba(23, 19, 31, .1); padding: 34px 26px; }
+body.site .order-success-emoji { color: #18a56b; }
+
+body.auth-body { background: radial-gradient(900px 600px at 100% 0%, rgba(91, 43, 224, .1), transparent 60%), #f7f4ee; }
+body.auth-body .auth-shell { border-radius: 30px; overflow: hidden; box-shadow: 0 30px 80px rgba(23, 19, 31, .18); background: #fff; }
+body.auth-body .auth-side { background: linear-gradient(155deg, #1d172e 0%, #12101b 55%, #2a1568 100%); }
+body.auth-body .auth-card { border-radius: 24px; }
+body.auth-body .auth-lock { color: #5b2be0; }
+body.auth-body .auth-features li i { color: #ffd21e; font-style: normal; font-weight: 900; }
+
+/* ---------- تماس، درباره و گالری ---------- */
+body.site .contact-card { background: #fff; border: 1px solid rgba(23, 19, 31, .07); box-shadow: 0 12px 30px rgba(23, 19, 31, .05); transition: transform .2s, box-shadow .2s; }
+body.site .contact-card:hover { transform: translateY(-4px); box-shadow: 0 20px 44px rgba(23, 19, 31, .1); }
+body.site .contact-card-phone { background: linear-gradient(140deg, #5b2be0, #3f1bb0); box-shadow: 0 20px 44px rgba(91, 43, 224, .26); }
+body.site .contact-panel-dark { border-radius: 26px; background: linear-gradient(155deg, #1d172e, #12101b); }
+body.site .contact-panel-light { background: #fff; border: 1px solid rgba(23, 19, 31, .07); border-radius: 26px; }
+body.site .about-value { border: 1px solid rgba(23, 19, 31, .06); box-shadow: 0 14px 34px rgba(23, 19, 31, .06); }
+body.site .about-values-grid .about-value-violet { background: linear-gradient(150deg, #5b2be0, #3f1bb0); }
+body.site .about-values-grid .about-value-yellow { background: linear-gradient(150deg, #ffe066, #ffd21e); }
+body.site .about-values-grid .about-value-ink { background: linear-gradient(150deg, #221d34, #12101b); }
+body.site .numbers-strip { background: #fff; border: 1px solid rgba(23, 19, 31, .07); border-radius: 26px; box-shadow: 0 14px 36px rgba(23, 19, 31, .06); }
+body.site .numbers-strip b { color: var(--violet); }
+body.site .numbers-strip span { color: #5f5872; }
+body.site .numbers-strip div { border-left-color: rgba(23, 19, 31, .09); }
+body.site .about-value-violet p, body.site .about-value-ink p { color: rgba(255, 255, 255, .88); }
+body.site .about-value-yellow p { color: rgba(18, 16, 27, .78); }
+body.site .soft-cta { background: linear-gradient(135deg, #f1ebff 0%, #fff7df 100%); border: 1px solid rgba(91, 43, 224, .1); box-shadow: 0 18px 44px rgba(23, 19, 31, .06); }
+body.site .cta-panel { background: linear-gradient(145deg, #2a1568 0%, #17131f 62%, #12101b 100%); box-shadow: 0 30px 70px rgba(23, 19, 31, .28); }
+body.site .filter-pills { background: #fff; border: 1px solid rgba(23, 19, 31, .06); padding: 6px; border-radius: 16px; box-shadow: 0 6px 18px rgba(23, 19, 31, .04); }
+body.site .filter-pill { border-color: transparent; background: transparent; }
+body.site .filter-pill.is-active { background: #17131f; color: #fff; }
+body.site .filter-form { background: #fff; border: 1px solid rgba(23, 19, 31, .07); border-radius: 24px; box-shadow: 0 14px 36px rgba(23, 19, 31, .05); }
+body.site .tpl-detail-hero { box-shadow: 0 24px 60px rgba(23, 19, 31, .16); }
+body.site .faq-item { background: #fff; border: 1px solid rgba(23, 19, 31, .07); box-shadow: 0 8px 24px rgba(23, 19, 31, .04); }
+body.site .faq-contact-card { background: linear-gradient(145deg, #221d34, #12101b); border-radius: 24px; box-shadow: 0 18px 40px rgba(23, 19, 31, .16); }
+
+/* ---------- فوتر ---------- */
+body.site .site-footer { background: linear-gradient(165deg, #1b1628 0%, #12101b 65%); }
+body.site .footer-order { background: var(--yellow); color: #12101b; border-radius: 99px; padding: 8px 14px; font-weight: 800; display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; }
+
+/* ---------- پنل مدیریت و رستوران ---------- */
+/* طراحی پنل‌ها در فایل panel.css نگهداری می‌شود. */
+
+/* ---------- ریسپانسیو ---------- */
+@media (max-width: 1020px) {
+    body.site .main-nav {
+        background: #fff;
+        border: 0;
+        border-radius: 0;
+        padding: 0;
+        box-shadow: none;
+    }
+    body.site .header-inner { height: 72px; }
+}
+@media (max-width: 640px) {
+    body.site .container { width: min(1200px, 100% - 28px); }
+    body.site .section { padding-top: 52px; padding-bottom: 52px; }
+    body.site .header-inner { height: 66px; gap: 10px; }
+    body.site .brand-mark { width: 42px; height: 42px; border-radius: 13px; }
+    body.site .brand-text strong { font-size: 24px; }
+    body.site .header-cta { display: none; }
+    body.site .form-card { padding: 18px 15px; border-radius: 20px; }
+    body.site .form-grid { grid-template-columns: 1fr; }
+    body.site .order-success-card { padding: 24px 16px; }
+    body.site .srv-card { padding: 22px 18px; border-radius: 22px; }
+    body.site .gallery-card, body.site .tpl-card, body.site .listing-card, body.site .rest-card { border-radius: 22px; }
+}

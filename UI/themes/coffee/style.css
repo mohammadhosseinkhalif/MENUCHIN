@@ -1,0 +1,53 @@
+/* قالب کافه */
+.tpl-coffee { background: var(--bg); font-family: 'Vazirmatn', Tahoma, sans-serif; }
+.tpl-coffee .cof-head { position: relative; padding: 18px 0 8px; background: radial-gradient(circle at 88% 12%, color-mix(in srgb, var(--accent) 26%, transparent), transparent 32%); }
+.tpl-coffee .cof-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding-bottom: 18px; }
+.tpl-coffee .cof-est { font-size: 10.5px; color: var(--muted); letter-spacing: .3px; }
+.tpl-coffee .cof-brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font); font-size: 25px; color: var(--primary-ink); line-height: 1; }
+.tpl-coffee .cof-brand img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent); background: #fff; }
+.tpl-coffee .cof-bean { width: 68px; height: 68px; border-radius: 50%; background: var(--primary); color: #fff8ee; display: grid; place-items: center; font-size: 33px; }
+.tpl-coffee .cof-hero { display: grid; grid-template-columns: 1fr; gap: 22px; align-items: center; padding-top: 12px; padding-bottom: 22px; }
+@media (min-width: 760px) { .tpl-coffee .cof-hero { grid-template-columns: 1.05fr .95fr; gap: 34px; padding-top: 22px; padding-bottom: 30px; } }
+.tpl-coffee .cof-script { display: inline-block; color: var(--accent-ink); font-family: var(--font); font-size: 17px; line-height: 1.4; margin-bottom: 6px; position: relative; }
+.tpl-coffee .cof-script::after { content: ""; display: block; width: 46px; height: 3px; border-radius: 3px; background: var(--accent); margin-top: 2px; opacity: .6; }
+.tpl-coffee .cof-hero h1 { font-family: var(--font); font-weight: 400; font-size: clamp(38px, 8vw, 62px); line-height: 1.25; color: var(--primary-ink); margin-bottom: 12px; }
+.tpl-coffee .cof-hero-text > p { color: var(--muted); font-size: 13.5px; line-height: 2.1; max-width: 470px; margin-bottom: 18px; }
+.tpl-coffee .cof-feature-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.tpl-coffee .cof-feature-row span { background: color-mix(in srgb, var(--accent) 17%, var(--bg)); border: 1px dashed color-mix(in srgb, var(--primary) 28%, transparent); border-radius: 15px; padding: 8px 13px; font-size: 11px; color: var(--text); line-height: 1.7; }
+.tpl-coffee .cof-feature-row b { display: block; font-size: 9.5px; color: var(--primary-ink); font-weight: 700; }
+.tpl-coffee .cof-hero-art { position: relative; width: min(300px, 82%); margin: 6px auto 0; }
+.tpl-coffee .cof-arch { border-radius: 160px 160px 28px 28px; overflow: hidden; aspect-ratio: 4 / 4.4; border: 7px solid color-mix(in srgb, var(--accent) 45%, var(--bg)); box-shadow: 0 22px 40px rgba(78,49,28,.18); background: var(--soft); }
+.tpl-coffee .cof-arch img { width: 100%; height: 100%; object-fit: cover; }
+.tpl-coffee .cof-stamp { position: absolute; left: -16px; bottom: 22px; width: 68px; height: 68px; border-radius: 50%; background: var(--primary); color: #fff7ea; display: grid; place-items: center; text-align: center; font-family: var(--font); font-size: 14px; line-height: 1.15; transform: rotate(-10deg); border: 3px solid var(--bg); box-shadow: 0 8px 18px rgba(43,29,20,.25); }
+.tpl-coffee .cof-dot { position: absolute; border-radius: 50%; background: var(--accent); }
+.tpl-coffee .cof-dot-1 { width: 16px; height: 16px; top: 8%; right: -10px; opacity: .8; }
+.tpl-coffee .cof-dot-2 { width: 8px; height: 8px; bottom: 20%; right: 4px; background: var(--primary); opacity: .5; }
+.tpl-coffee .cof-nav { position: sticky; top: 0; z-index: 25; padding: 8px 0; background: color-mix(in srgb, var(--bg) 93%, transparent); backdrop-filter: blur(12px); border-top: 1px dashed color-mix(in srgb, var(--primary) 22%, transparent); border-bottom: 1px dashed color-mix(in srgb, var(--primary) 22%, transparent); }
+.tpl-coffee .cof-nav .tpl-cats { gap: 7px; padding: 4px 0; }
+.tpl-coffee .cat-link { padding: 8px 15px; border-radius: 99px; background: color-mix(in srgb, var(--accent) 16%, var(--bg)); color: var(--primary-ink); font-size: 12px; font-weight: 700; border: 1px solid transparent; transition: .2s; }
+.tpl-coffee .cat-link.is-active, .tpl-coffee .cat-link:hover { background: var(--primary); color: #fff8ee; border-color: var(--primary); }
+.tpl-coffee .cof-main { padding: 8px 0 40px; }
+.tpl-coffee .cof-sec { padding-top: 28px; scroll-margin-top: 68px; }
+.tpl-coffee .cof-sec-head { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+.tpl-coffee .cof-leaf { font-size: 24px; color: var(--accent-ink); line-height: 1; flex: none; }
+.tpl-coffee .cof-sec-head h2 { font-family: var(--font); font-weight: 400; font-size: 28px; line-height: 1.3; color: var(--primary-ink); margin: 0; }
+.tpl-coffee .cof-sec-head p { font-size: 11.5px; color: var(--muted); margin: 2px 0 0; }
+.tpl-coffee .cof-rule { flex: 1; height: 1px; border-top: 1px dashed color-mix(in srgb, var(--primary) 30%, transparent); margin-right: 6px; }
+.tpl-coffee .cof-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+@media (min-width: 760px) { .tpl-coffee .cof-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; } }
+.tpl-coffee .cof-card { background: color-mix(in srgb, var(--bg) 90%, #fff 10%); border: 1px solid color-mix(in srgb, var(--primary) 12%, transparent); border-radius: 24px; padding: 9px 9px 14px; display: flex; flex-direction: column; transition: transform .25s, box-shadow .25s; box-shadow: 0 10px 24px rgba(86,56,34,.06); }
+.tpl-coffee .cof-card:hover { transform: translateY(-4px) rotate(-.4deg); box-shadow: 0 18px 32px rgba(86,56,34,.13); }
+.tpl-coffee .cof-card .p-media { height: var(--card-img-h, 190px); border-radius: 90px 90px 18px 18px; }
+@media (max-width: 420px) { .tpl-coffee .cof-card .p-media { height: 135px; border-radius: 70px 70px 14px 14px; } }
+.tpl-coffee .cof-badge { position: absolute; bottom: 9px; right: 9px; z-index: 2; background: var(--accent); color: #2b1d14; font-size: 9.5px; padding: 3px 8px; }
+.tpl-coffee .cof-card .p-body { padding: 11px 5px 0; text-align: center; display: flex; flex-direction: column; flex: 1; }
+.tpl-coffee .cof-card .p-title { font-family: var(--font); font-weight: 400; font-size: 20px; line-height: 1.5; color: var(--primary-ink); margin-bottom: 3px; }
+.tpl-coffee .cof-card .p-desc { font-size: 11px; line-height: 1.85; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 10px; }
+.tpl-coffee .cof-foot { margin-top: auto; padding-top: 9px; border-top: 1px dashed color-mix(in srgb, var(--primary) 25%, transparent); display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.tpl-coffee .cof-card .p-price { color: var(--primary-ink); font-size: 13px; }
+.tpl-coffee .cof-card .p-more { color: var(--accent-ink); font-size: 10px; font-weight: 600; }
+.tpl-coffee .cof-noimg { display: grid; place-items: center; height: 100%; font-size: 32px; }
+.tpl-coffee .cof-empty { color: var(--muted); font-size: 12.5px; text-align: center; grid-column: 1/-1; padding: 18px 0; }
+.tpl-coffee .cof-arch-empty { width: 100%; height: 100%; display: grid; place-items: center; font-size: 56px; color: var(--primary); }
+.tpl-coffee .p-title, .tpl-coffee .pd-title { font-family: var(--font); }
+.tpl-coffee .pd-btn { background: var(--primary); color: #fff8ee; }

@@ -1,0 +1,49 @@
+/* قالب تصویرمحور */
+.tpl-imagefocus { background: var(--bg); color: var(--text); }
+.tpl-imagefocus .if-head { min-height: 390px; background-color: #15131c; background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: space-between; padding: 18px 0 28px; color: #fff; border-radius: 0 0 34px 34px; }
+.tpl-imagefocus .if-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.tpl-imagefocus .if-brand { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 800; }
+.tpl-imagefocus .if-dot { width: 66px; height: 66px; border-radius: 18px; background: var(--primary); color: #17131f; display: grid; place-items: center; font-size: 29px; font-weight: 900; }
+.tpl-imagefocus .if-brand img { width: 72px; height: 72px; border-radius: 18px; object-fit: cover; background: #fff; border: 2px solid rgba(255,255,255,.65); }
+.tpl-imagefocus .if-tag { background: rgba(255,255,255,.13); border: 1px solid rgba(255,255,255,.25); backdrop-filter: blur(10px); padding: 5px 12px; border-radius: 99px; font-size: 10.5px; }
+.tpl-imagefocus .if-hero { padding-top: 90px; }
+.tpl-imagefocus .if-kicker { display: inline-block; font-size: 10.5px; font-weight: 700; color: var(--primary-ink); letter-spacing: .8px; margin-bottom: 7px; }
+.tpl-imagefocus .if-hero h1 { font-size: clamp(36px, 9vw, 64px); line-height: 1.2; font-weight: 900; margin-bottom: 9px; letter-spacing: -1px; text-shadow: 0 4px 26px rgba(0,0,0,.4); }
+.tpl-imagefocus .if-hero p { color: rgba(255,255,255,.92); font-size: 13px; line-height: 2; max-width: 530px; margin-bottom: 12px; }
+.tpl-imagefocus .if-hero-meta { display: flex; flex-wrap: wrap; gap: 7px; }
+.tpl-imagefocus .if-hero-meta span { font-size: 10.5px; background: rgba(0,0,0,.36); border: 1px solid rgba(255,255,255,.17); padding: 4px 11px; border-radius: 99px; backdrop-filter: blur(6px); }
+.tpl-imagefocus .if-nav { position: sticky; top: 0; z-index: 30; background: color-mix(in srgb, var(--bg) 93%, transparent); backdrop-filter: blur(14px); padding: 8px 0; }
+.tpl-imagefocus .if-nav .tpl-cats { gap: 8px; }
+.tpl-imagefocus .cat-link { padding: 8px 15px; border-radius: 99px; background: color-mix(in srgb, #fff 9%, var(--bg)); color: #fff; font-size: 11.5px; font-weight: 700; transition: .2s; }
+.tpl-imagefocus .cat-link.is-active, .tpl-imagefocus .cat-link:hover { background: var(--primary); color: #17131f; }
+.tpl-imagefocus .if-main { padding: 6px 0 34px; }
+.tpl-imagefocus .if-sec { padding-top: 26px; scroll-margin-top: 64px; }
+.tpl-imagefocus .if-sec-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 4px; }
+.tpl-imagefocus .if-sec-head h2 { font-size: 22px; font-weight: 900; margin: 0; }
+.tpl-imagefocus .if-count { font-size: 10.5px; color: var(--primary-ink); font-weight: 700; background: color-mix(in srgb, var(--primary) 13%, var(--bg)); padding: 3px 10px; border-radius: 99px; white-space: nowrap; }
+.tpl-imagefocus .if-sec-desc { font-size: 11.5px; color: var(--muted); margin: 0 0 12px; }
+.tpl-imagefocus .if-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (min-width: 760px) { .tpl-imagefocus .if-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } }
+.tpl-imagefocus .if-card { aspect-ratio: 3 / 4; border-radius: 20px; background: #18161f; isolation: isolate; display: block; }
+.tpl-imagefocus .if-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,7,12,0) 30%, rgba(8,7,12,.55) 58%, rgba(8,7,12,.96) 100%); z-index: 1; pointer-events: none; }
+.tpl-imagefocus .if-card .p-media { position: absolute; inset: 0; height: auto; border-radius: 0; background: #1b1822; }
+.tpl-imagefocus .if-card .p-media img { height: 100%; width: 100%; }
+.tpl-imagefocus .if-card:hover .p-media img { transform: scale(1.07); }
+.tpl-imagefocus .if-badge { position: absolute; top: 10px; right: 10px; z-index: 3; background: var(--primary); color: #17131f; font-size: 9.5px; padding: 3px 9px; }
+.tpl-imagefocus .if-card .p-body { position: absolute; inset: auto 0 0 0; z-index: 2; padding: 12px 12px 13px; color: #fff; display: flex; flex-direction: column; }
+.tpl-imagefocus .if-card .p-title { color: #fff; font-size: 15px; font-weight: 800; margin-bottom: 3px; line-height: 1.5; }
+.tpl-imagefocus .if-card .p-desc { color: rgba(255,255,255,.84); font-size: 10.5px; line-height: 1.75; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 8px; }
+.tpl-imagefocus .if-card-foot { display: flex; align-items: center; justify-content: space-between; gap: 5px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,.15); }
+.tpl-imagefocus .if-card .p-price { color: var(--primary-ink); font-size: 12px; font-weight: 800; }
+.tpl-imagefocus .if-arrow { width: 25px; height: 25px; border-radius: 50%; background: rgba(255,255,255,.14); display: grid; place-items: center; font-size: 12px; flex: none; }
+.tpl-imagefocus .if-noimg { height: 100%; display: grid; place-items: center; font-size: 41px; }
+.tpl-imagefocus .if-empty { color: var(--muted); text-align: center; font-size: 12px; padding: 18px 0; grid-column: 1/-1; }
+.tpl-imagefocus .if-foot { border-top: 1px solid color-mix(in srgb, #fff 10%, transparent); padding: 22px 0 22px; }
+.tpl-imagefocus .if-foot-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.tpl-imagefocus .if-foot-in strong { font-size: 15px; color: #fff; display: block; }
+.tpl-imagefocus .if-foot-in p { margin: 2px 0 0; font-size: 10.5px; color: var(--muted); }
+.tpl-imagefocus .if-foot-in > span { font-size: 11px; font-weight: 800; color: var(--primary-ink); background: color-mix(in srgb, var(--primary) 12%, var(--bg)); border: 1px solid color-mix(in srgb, var(--primary) 28%, transparent); padding: 5px 11px; border-radius: 99px; white-space: nowrap; }
+.tpl-imagefocus .if-copy { text-align: center; font-size: 10px; color: color-mix(in srgb, var(--text) 58%, var(--bg)); margin: 16px 0 0; }
+.tpl-imagefocus .pd-card { background: #17151e; border-color: rgba(255,255,255,.1); }
+.tpl-imagefocus .pd-back { background: #1a1822; border-color: rgba(255,255,255,.1); }
+.tpl-imagefocus .if-card .p-media::after { display: none; }

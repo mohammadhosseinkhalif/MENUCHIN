@@ -1,0 +1,67 @@
+/* قالب مجله‌ای */
+.tpl-magazine { background: var(--bg); font-family: 'Vazirmatn', Tahoma, sans-serif; }
+.tpl-magazine .mag-masthead { padding: 12px 0 0; }
+.tpl-magazine .mag-topline { display: flex; align-items: center; justify-content: space-between; gap: 10px; border-top: 4px solid var(--text); border-bottom: 1px solid var(--text); padding: 7px 0; font-size: 9.5px; font-weight: 600; letter-spacing: .2px; color: var(--text); }
+.tpl-magazine .mag-topline span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tpl-magazine .mag-title { display: flex; align-items: center; gap: 14px; padding: 24px 0 20px; border-bottom: 1px solid var(--text); }
+.tpl-magazine .mag-title-main { flex: 1; min-width: 0; }
+.tpl-magazine .mag-kicker { display: inline-block; background: color-mix(in srgb, var(--primary) 80%, var(--text)); color: #fff; font-size: 9.5px; font-weight: 700; padding: 3px 8px; margin-bottom: 8px; transform: rotate(-1.5deg); }
+.tpl-magazine .mag-title h1 { font-family: var(--font); font-weight: 700; font-size: clamp(34px, 8vw, 62px); line-height: 1.3; letter-spacing: -.5px; margin: 0 0 5px; }
+.tpl-magazine .mag-title-main p { color: var(--muted); font-size: 12px; line-height: 2; margin: 0; max-width: 540px; }
+.tpl-magazine .mag-title-side { flex: none; width: 92px; display: flex; flex-direction: column; align-items: center; gap: 5px; }
+.tpl-magazine .mag-title-side img { width: 90px; height: 90px; border-radius: 50%; object-fit: cover; border: 3px solid var(--text); }
+.tpl-magazine .mag-monogram { width: 86px; height: 86px; display: grid; place-items: center; border: 2px solid var(--text); border-radius: 50%; font-family: var(--font); font-size: 36px; color: var(--primary-ink); }
+.tpl-magazine .mag-title-num { font-family: var(--font); font-size: 42px; line-height: 1; color: var(--primary-ink); font-weight: 700; text-align: center; }
+.tpl-magazine .mag-title-num small { display: block; font-family: 'Vazirmatn', Tahoma, sans-serif; font-size: 8.5px; font-weight: 500; color: var(--muted); margin-top: 4px; }
+.tpl-magazine .mag-feature-wrap { padding-top: 20px; }
+.tpl-magazine .mag-feature { display: grid; grid-template-columns: 1fr; background: var(--accent); color: #fff; overflow: hidden; border-radius: 4px; }
+@media (min-width: 720px) { .tpl-magazine .mag-feature { grid-template-columns: 1.08fr .92fr; min-height: 300px; } }
+.tpl-magazine .mag-feature-media { min-height: 210px; max-height: 320px; overflow: hidden; background: var(--soft); }
+.tpl-magazine .mag-feature-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.tpl-magazine .mag-feature:hover .mag-feature-media img { transform: scale(1.04); }
+.tpl-magazine .mag-feature-body { padding: 22px 22px 20px; display: flex; flex-direction: column; justify-content: center; position: relative; }
+.tpl-magazine .mag-label { display: inline-block; font-size: 9.5px; font-weight: 700; letter-spacing: .4px; color: var(--primary-ink); margin-bottom: 6px; }
+.tpl-magazine .mag-feature .mag-label { color: #ffd9cc; }
+.tpl-magazine .mag-cat { font-size: 10px; border: 1px solid rgba(255,255,255,.4); align-self: flex-start; padding: 2px 8px; margin-bottom: 10px; border-radius: 99px; }
+.tpl-magazine .mag-feature h2 { font-family: var(--font); font-weight: 700; font-size: clamp(26px, 4.5vw, 38px); line-height: 1.4; margin-bottom: 8px; color: #fff; }
+.tpl-magazine .mag-feature p { color: rgba(255,255,255,.8); font-size: 12px; line-height: 2.05; margin-bottom: 16px; }
+.tpl-magazine .mag-feature-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.22); }
+.tpl-magazine .mag-price { font-family: var(--font); font-size: 21px; font-weight: 700; color: #fff; line-height: 1.3; }
+.tpl-magazine .mag-price small { font-family: 'Vazirmatn', Tahoma, sans-serif; font-size: 9.5px; font-weight: 400; opacity: .7; }
+.tpl-magazine .mag-read { font-size: 11px; font-weight: 700; white-space: nowrap; }
+.tpl-magazine .mag-nav { position: sticky; top: 0; z-index: 30; background: color-mix(in srgb, var(--bg) 93%, transparent); backdrop-filter: blur(11px); margin-top: 18px; border-top: 1px solid var(--text); border-bottom: 1px solid var(--line); }
+.tpl-magazine .mag-nav .tpl-cats { gap: 20px; padding: 11px 0; }
+.tpl-magazine .cat-link { font-family: var(--font); font-size: 14px; font-weight: 600; color: var(--muted); opacity: 1; }
+.tpl-magazine .cat-link.is-active { color: var(--primary-ink); opacity: 1; font-weight: 700; }
+.tpl-magazine .mag-main { padding: 2px 0 34px; }
+.tpl-magazine .mag-sec { padding-top: 28px; scroll-margin-top: 66px; }
+.tpl-magazine .mag-cat-head { display: flex; align-items: flex-end; gap: 11px; padding-bottom: 10px; border-bottom: 2px solid var(--text); margin-bottom: 15px; }
+.tpl-magazine .mag-big-num { font-family: var(--font); font-size: clamp(38px, 6vw, 54px); line-height: .9; color: transparent; -webkit-text-stroke: 1.5px var(--primary); font-weight: 700; flex: none; }
+.tpl-magazine .mag-cat-head > div { flex: 1; min-width: 0; }
+.tpl-magazine .mag-cat-head .mag-label { margin-bottom: 0; }
+.tpl-magazine .mag-cat-head h2 { font-family: var(--font); font-weight: 700; font-size: 25px; line-height: 1.35; margin: 0; }
+.tpl-magazine .mag-cat-head p { font-size: 11px; color: var(--muted); margin: 1px 0 0; }
+.tpl-magazine .mag-cat-count { flex: none; font-size: 10px; font-weight: 600; color: var(--muted); padding-bottom: 3px; white-space: nowrap; }
+.tpl-magazine .mag-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 13px; align-items: start; }
+@media (min-width: 760px) { .tpl-magazine .mag-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 20px; } }
+.tpl-magazine .mag-card { display: flex; flex-direction: column; gap: 9px; background: transparent; }
+.tpl-magazine .mag-card .p-media { height: var(--card-img-h, 250px); border-radius: 3px; background: var(--soft); }
+@media (max-width: 520px) { .tpl-magazine .mag-grid { grid-template-columns: 1fr; gap: 24px; } .tpl-magazine .mag-card { display: grid; grid-template-columns: 120px minmax(0, 1fr); align-items: start; gap: 12px; } .tpl-magazine .mag-card .p-media { height: 135px; } }
+.tpl-magazine .mag-badge { position: absolute; top: 8px; right: 8px; z-index: 2; background: color-mix(in srgb, var(--primary) 80%, var(--text)); color: #fff; font-size: 9px; border-radius: 0; padding: 3px 8px; }
+.tpl-magazine .mag-card .p-body { display: flex; flex-direction: column; flex: 1; position: relative; }
+.tpl-magazine .mag-item-num { font-family: Georgia, serif; font-size: 10px; font-weight: 700; color: var(--primary-ink); letter-spacing: 1px; margin-bottom: 2px; }
+.tpl-magazine .mag-card .p-title { font-family: var(--font); font-weight: 700; font-size: 19px; line-height: 1.5; margin-bottom: 4px; }
+.tpl-magazine .mag-card .p-desc { font-size: 11px; line-height: 1.9; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 10px; }
+.tpl-magazine .mag-card-foot { margin-top: auto; padding-top: 8px; border-top: 1px solid var(--line); display: flex; flex-direction: column; align-items: flex-start; gap: 3px; }
+.tpl-magazine .mag-card .p-price { color: var(--primary-ink); font-family: var(--font); font-size: 16px; font-weight: 700; }
+.tpl-magazine .mag-card .p-more { color: var(--text); font-size: 10px; font-weight: 600; }
+.tpl-magazine .mag-noimg { height: 100%; display: grid; place-items: center; font-size: 34px; }
+.tpl-magazine .mag-empty { color: var(--muted); text-align: center; font-size: 12px; grid-column: 1/-1; padding: 18px 0; }
+.tpl-magazine .mag-foot { border-top: 4px solid var(--text); padding: 18px 0 24px; margin-top: 10px; }
+.tpl-magazine .mag-foot-title { font-family: var(--font); font-size: 28px; font-weight: 700; line-height: 1.3; margin-bottom: 8px; color: var(--primary-ink); }
+.tpl-magazine .mag-foot-row { display: flex; justify-content: space-between; gap: 10px 20px; flex-wrap: wrap; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 9px 0; font-size: 10px; color: var(--muted); margin-bottom: 9px; }
+.tpl-magazine .mag-foot small { font-size: 9.5px; color: var(--muted); opacity: .9; }
+.tpl-magazine .pd-title { font-family: var(--font); }
+.tpl-magazine .pd-cat { background: var(--accent); color: #fff; }
+.tpl-magazine .pd-back:hover { background: color-mix(in srgb, var(--primary) 80%, var(--text)); color: #fff; }
+.tpl-magazine .pd-btn { background: color-mix(in srgb, var(--primary) 80%, var(--text)); color: #fff; border-radius: 4px; }

@@ -1,0 +1,53 @@
+/* قالب مدرن */
+.tpl-modern { background: var(--bg); }
+.tpl-modern .mod-hero { position: relative; background: linear-gradient(140deg, var(--primary) 0%, color-mix(in srgb, var(--primary) 78%, #000 22%) 100%); color: #fff; border-radius: 0 0 42px 42px; padding: 20px 0 36px; overflow: hidden; isolation: isolate; }
+.tpl-modern .mod-blob { position: absolute; border-radius: 50%; z-index: -1; filter: blur(2px); }
+.tpl-modern .mod-blob-1 { width: 230px; height: 230px; background: var(--accent); opacity: .2; top: -90px; left: -70px; }
+.tpl-modern .mod-blob-2 { width: 130px; height: 130px; border: 24px solid var(--accent); opacity: .28; bottom: -40px; right: -30px; background: transparent; }
+.tpl-modern .mod-ring { position: absolute; width: 180px; height: 180px; border-radius: 50%; border: 1px dashed rgba(255,255,255,.28); top: 72px; left: 26%; z-index: -1; }
+.tpl-modern .mod-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; position: relative; z-index: 2; }
+.tpl-modern .mod-brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 15px; }
+.tpl-modern .mod-logo { width: 68px; height: 68px; border-radius: 18px; background: var(--accent); color: #17131f; display: grid; place-items: center; font-weight: 900; font-size: 29px; transform: rotate(-6deg); }
+.tpl-modern .mod-brand img { width: 72px; height: 72px; border-radius: 18px; object-fit: cover; background: #fff; border: 2px solid rgba(255,255,255,.55); }
+.tpl-modern .mod-tag { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.24); padding: 6px 13px; border-radius: 99px; font-size: 11px; backdrop-filter: blur(8px); }
+.tpl-modern .mod-hero-body { padding: 34px 0 6px; position: relative; z-index: 2; max-width: 660px; }
+.tpl-modern .mod-eyebrow { display: inline-block; background: var(--accent); color: #17131f; font-size: 11px; font-weight: 800; padding: 5px 12px; border-radius: 9px; transform: rotate(-2deg); margin-bottom: 14px; box-shadow: 0 6px 16px rgba(0,0,0,.18); }
+.tpl-modern .mod-hero h1 { font-size: clamp(34px, 8vw, 56px); font-weight: 900; line-height: 1.25; margin-bottom: 12px; letter-spacing: -1px; }
+.tpl-modern .mod-hero-body p { color: rgba(255,255,255,.84); font-size: 13.5px; line-height: 2.05; max-width: 520px; margin-bottom: 18px; }
+.tpl-modern .mod-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.tpl-modern .mod-chips span { background: rgba(255,255,255,.13); border: 1px solid rgba(255,255,255,.2); border-radius: 99px; padding: 6px 13px; font-size: 11px; }
+.tpl-modern .mod-nav { position: sticky; top: 0; z-index: 30; padding: 14px 0 8px; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(14px); }
+.tpl-modern .mod-nav .tpl-cats { gap: 8px; padding-bottom: 6px; }
+.tpl-modern .cat-link { padding: 9px 16px; border-radius: 99px; background: #fff; border: 1.5px solid var(--line); font-size: 12px; font-weight: 700; color: var(--text); box-shadow: 0 4px 12px rgba(23,19,31,.05); transition: .2s; }
+.tpl-modern .cat-link.is-active, .tpl-modern .cat-link:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
+.tpl-modern .mod-main { padding: 6px 0 42px; }
+.tpl-modern .mod-sec { padding-top: 30px; scroll-margin-top: 74px; }
+.tpl-modern .mod-sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; margin-bottom: 16px; }
+.tpl-modern .mod-kicker { font-size: 10px; color: var(--primary-ink); font-weight: 800; letter-spacing: .6px; }
+.tpl-modern .mod-sec-head h2 { font-size: 25px; font-weight: 900; margin: 1px 0 3px; line-height: 1.4; }
+.tpl-modern .mod-sec-head p { font-size: 12px; color: var(--muted); margin: 0; }
+.tpl-modern .mod-count { flex: none; background: var(--soft); color: var(--primary-ink); border-radius: 14px; min-width: 58px; text-align: center; padding: 7px 10px; font-weight: 900; font-size: 17px; line-height: 1.3; }
+.tpl-modern .mod-count small { display: block; font-size: 9px; font-weight: 600; }
+.tpl-modern .mod-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+.tpl-modern .mod-card { background: #fff; border-radius: 24px; border: 1px solid color-mix(in srgb, var(--primary) 8%, transparent); box-shadow: 0 12px 28px rgba(45,24,110,.08); display: flex; flex-direction: column; transition: transform .25s, box-shadow .25s; }
+.tpl-modern .mod-card:hover { transform: translateY(-4px); box-shadow: 0 18px 36px rgba(45,24,110,.15); }
+.tpl-modern .mod-card .p-media { height: var(--card-img-h, 190px); }
+.tpl-modern .mod-badge { position: absolute; top: 10px; right: 10px; background: var(--accent); color: #17131f; z-index: 2; font-size: 10px; }
+.tpl-modern .mod-card .p-body { padding: 12px 12px 13px; display: flex; flex-direction: column; flex: 1; }
+.tpl-modern .mod-card .p-title { font-size: 14.5px; font-weight: 800; margin-bottom: 4px; }
+.tpl-modern .mod-card .p-desc { font-size: 11px; line-height: 1.8; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 10px; }
+.tpl-modern .mod-foot { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: auto; }
+.tpl-modern .mod-card .p-price { font-size: 12.5px; color: var(--primary-ink); font-weight: 900; }
+.tpl-modern .mod-plus { width: 27px; height: 27px; border-radius: 10px; background: var(--primary); color: #fff; display: grid; place-items: center; font-size: 18px; font-weight: 500; line-height: 1; flex: none; }
+.tpl-modern .mod-noimg { height: 100%; display: grid; place-items: center; font-size: 34px; }
+.tpl-modern .mod-empty { color: var(--muted); text-align: center; font-size: 13px; grid-column: 1/-1; padding: 16px 0; }
+@media (min-width: 680px) {
+    .tpl-modern .mod-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .tpl-modern .mod-grid .product-card:first-child { grid-column: span 2; display: grid; grid-template-columns: 1.15fr 1fr; align-items: stretch; }
+    .tpl-modern .mod-grid .product-card:first-child .p-media { height: 100%; min-height: 230px; }
+    .tpl-modern .mod-grid .product-card:first-child .p-body { padding: 20px 18px; justify-content: center; }
+    .tpl-modern .mod-grid .product-card:first-child .p-title { font-size: 21px; margin-bottom: 8px; }
+    .tpl-modern .mod-grid .product-card:first-child .p-desc { font-size: 12.5px; -webkit-line-clamp: 3; }
+}
+.tpl-modern .pd-btn, .tpl-modern .pd-back:hover { background: var(--primary); }
+.tpl-modern .mod-card .p-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 70%, rgba(23,19,31,.1)); pointer-events: none; }
